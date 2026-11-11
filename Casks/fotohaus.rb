@@ -1,6 +1,6 @@
 cask "fotohaus" do
-  version "1.0.1"
-  sha256 "06675ca8301b46d7701f0c83dbb7d3896c713bfc599d171cf8541eaf6491bf87"
+  version "1.0.3"
+  sha256 "7de1e2bc62ec92a867e2ebd2546c6d9af2547e5f3631fe4d6d97173e283f14ce"
 
   url "https://github.com/aelnagish/Fotohaus/releases/download/v#{version}/Fotohaus-#{version}-arm64.dmg"
   name "Fotohaus"
